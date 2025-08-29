@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "collection_date": "2025-08-20T22:25:33.790040",
+    "collection_type": "eru_by_year",
+    "historical_years": 5,
+    "total_eru_processed": 27,
+    "total_eru_matched": 4,
+    "total_eru_detailed": 4,
+    "valid_event_ids_count": 1763,
+    "success_rate": 100.0,
+    "years_covered": [
+      "unknown"
+    ],
+    "api_endpoint_list": "https://goadmin.ifrc.org/api/v2/eru/",
+    "api_endpoint_detail": "https://goadmin.ifrc.org/api/v2/eru/{id}/",
+    "data_source": "eru_list_and_detail_apis",
+    "split_by_year": true,
+    "data_type": "detailed_eru",
+    "total_files": 1,
+    "index_created": "2025-08-20T22:25:33.793631"
+  },
+  "files": [
+    {
+      "year": "unknown",
+      "file_path": "raw_eru_detailed_unknown_20250820_222533.json",
+      "eru_count": 4,
+      "data_type": "detailed_eru"
+    }
+  ]
+}

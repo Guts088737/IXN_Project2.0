@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "processing_date": "2025-08-25T19:03:04.451779",
+    "total_facility_types": 9,
+    "total_units": 2240,
+    "data_type": "preprocessed_health_care_units_index"
+  },
+  "facility_types": [
+    {
+      "facility_type_id": 1,
+      "facility_type_name": "Ambulance Station",
+      "unit_count": 587,
+      "file_name": "preprocessing_local_units_ambulance_station_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 5,
+      "facility_type_name": "Primary Health Care Center",
+      "unit_count": 527,
+      "file_name": "preprocessing_local_units_primary_health_care_center_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 3,
+      "facility_type_name": "Hospital",
+      "unit_count": 262,
+      "file_name": "preprocessing_local_units_hospital_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 9,
+      "facility_type_name": "Other",
+      "unit_count": 167,
+      "file_name": "preprocessing_local_units_other_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 8,
+      "facility_type_name": "Specialized Services",
+      "unit_count": 53,
+      "file_name": "preprocessing_local_units_specialized_services_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 2,
+      "facility_type_name": "Blood Center",
+      "unit_count": 441,
+      "file_name": "preprocessing_local_units_blood_center_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 6,
+      "facility_type_name": "Residential Facility",
+      "unit_count": 15,
+      "file_name": "preprocessing_local_units_residential_facility_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 4,
+      "facility_type_name": "Pharmacy",
+      "unit_count": 12,
+      "file_name": "preprocessing_local_units_pharmacy_20250825_190304.json"
+    },
+    {
+      "facility_type_id": 7,
+      "facility_type_name": "Training Facility",
+      "unit_count": 176,
+      "file_name": "preprocessing_local_units_training_facility_20250825_190304.json"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "collection_date": "2025-08-21T22:43:40.323121",
+    "collection_type": "appeals_by_year",
+    "total_appeal_codes": 562,
+    "total_appeals_collected": 0,
+    "total_processed": 562,
+    "total_failed": 562,
+    "success_rate": 0.0,
+    "years_covered": [],
+    "api_endpoint_template": "https://goadmin.ifrc.org/api/v2/dref3/{appeal_code}/",
+    "data_source": "appeal_detail_api",
+    "split_by_year": true,
+    "data_type": "detailed_appeals",
+    "total_files": 0,
+    "index_created": "2025-08-21T22:43:40.325216"
+  },
+  "files": []
+}

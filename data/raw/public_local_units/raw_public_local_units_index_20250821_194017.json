@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "collection_date": "2025-08-21T19:40:17.275592",
+    "collection_type": "public_local_units_detailed_concurrent",
+    "total_units_found": 6857,
+    "total_units_collected": 6857,
+    "total_units_failed": 0,
+    "success_rate": 100.0,
+    "units_per_file": 500,
+    "total_chunks": 14,
+    "chunks_created": [
+      "chunk_01",
+      "chunk_02",
+      "chunk_03",
+      "chunk_04",
+      "chunk_05",
+      "chunk_06",
+      "chunk_07",
+      "chunk_08",
+      "chunk_09",
+      "chunk_10",
+      "chunk_11",
+      "chunk_12",
+      "chunk_13",
+      "chunk_14"
+    ],
+    "concurrent_workers": 15,
+    "api_endpoint_list": "https://goadmin.ifrc.org/api/v2/public-local-units/",
+    "api_endpoint_detail": "https://goadmin.ifrc.org/api/v2/public-local-units/{id}/",
+    "data_source": "public_local_units_detailed_concurrent_api",
+    "split_by_count": true,
+    "data_type": "public_local_units_index",
+    "total_files": 14,
+    "index_created": "2025-08-21T19:40:17.874332"
+  },
+  "files": [
+    {
+      "chunk_id": "chunk_01",
+      "file_path": "raw_public_local_units_chunk_01_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_02",
+      "file_path": "raw_public_local_units_chunk_02_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_03",
+      "file_path": "raw_public_local_units_chunk_03_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_04",
+      "file_path": "raw_public_local_units_chunk_04_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_05",
+      "file_path": "raw_public_local_units_chunk_05_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_06",
+      "file_path": "raw_public_local_units_chunk_06_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_07",
+      "file_path": "raw_public_local_units_chunk_07_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_08",
+      "file_path": "raw_public_local_units_chunk_08_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_09",
+      "file_path": "raw_public_local_units_chunk_09_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_10",
+      "file_path": "raw_public_local_units_chunk_10_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_11",
+      "file_path": "raw_public_local_units_chunk_11_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_12",
+      "file_path": "raw_public_local_units_chunk_12_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_13",
+      "file_path": "raw_public_local_units_chunk_13_20250821_194017.json",
+      "unit_count": 500,
+      "data_type": "public_local_units_by_count"
+    },
+    {
+      "chunk_id": "chunk_14",
+      "file_path": "raw_public_local_units_chunk_14_20250821_194017.json",
+      "unit_count": 357,
+      "data_type": "public_local_units_by_count"
+    }
+  ]
+}

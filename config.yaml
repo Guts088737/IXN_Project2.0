@@ -1,0 +1,69 @@
+# IFRC Data Collection Configuration
+
+# API Configuration
+api:
+  ifrc:
+    base_url: "https://goadmin.ifrc.org/api/v2"
+    endpoints:
+      events: "/event/"
+      countries: "/country/"
+      regions: "/region/"
+      districts: "/district/"
+      field_reports: "/field-report/"
+      dref3: "/dref3/"
+      eru: "/eru/"
+      personnel_by_event: "/personnel_by_event/"
+      public_local_units: "/public-local-units/"
+      local_units_options: "/local-units-options/"
+      disaster_type: "/disaster_type/"
+    auth:
+      token_env: "IFRC_TOKEN"
+      username_env: "IFRC_USERNAME"
+      password_env: "IFRC_PASSWORD"
+      user_id_env: "IFRC_USER_ID"
+    rate_limit:
+      requests_per_minute: 45      # Balanced between speed and stability
+      retry_delay: 2               # Reduced delay for faster recovery
+
+# Data Collection Settings
+data_collection:
+  historical_years: 5  # Only collect last 5 years of data
+  batch_size: 200       # Number of records to fetch per request (reduced for stability)
+  max_retries: 5       # Maximum retries for failed requests (increased)
+  timeout: 120         # Request timeout in seconds (increased for field reports)
+
+# Data Storage Paths
+paths:
+  raw_data: "data/raw"
+  processed_data: "data/processed"
+  interim_data: "data/interim"
+  features_data: "data/features"
+  models: "models"
+  outputs: "outputs"
+  logs: "logs"
+  # Module-specific raw data paths
+  raw_events: "data/raw/events"
+  raw_field_reports: "data/raw/field_reports"
+  raw_countries: "data/raw/countries"
+  raw_regions: "data/raw/regions"
+  raw_districts: "data/raw/districts"
+
+# File Naming Convention
+file_names:
+  raw_events: "raw_events"
+  raw_countries: "raw_countries"
+  raw_regions: "raw_regions"
+  raw_districts: "raw_districts"
+  raw_field_reports: "raw_field_reports"
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  modules:
+    - "data_collection"
+    - "features"
+    - "inference"
+    - "preprocessing"
+    - "tests"
+    - "training"

@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "collection_date": "2025-08-20T20:48:39.148174",
+    "collection_type": "list_by_year",
+    "historical_years": 5,
+    "date_range": {
+      "start": "2020-08-21",
+      "end": "2025-08-20"
+    },
+    "total_field_reports": 2117,
+    "total_processed": 3462,
+    "total_matched": 2117,
+    "valid_event_ids_count": 1763,
+    "years_covered": [
+      "2025",
+      "2024",
+      "2023",
+      "2022",
+      "2021",
+      "2020"
+    ],
+    "api_endpoint": "https://goadmin.ifrc.org/api/v2/field-report/",
+    "data_source": "list_api_only",
+    "split_by_year": true,
+    "data_type": "list_field_reports",
+    "total_files": 6,
+    "index_created": "2025-08-20T20:48:39.957432"
+  },
+  "files": [
+    {
+      "year": "2025",
+      "file_path": "raw_field_reports_list_2025_20250820_204839.json",
+      "report_count": 259,
+      "data_type": "list_field_reports"
+    },
+    {
+      "year": "2024",
+      "file_path": "raw_field_reports_list_2024_20250820_204839.json",
+      "report_count": 426,
+      "data_type": "list_field_reports"
+    },
+    {
+      "year": "2023",
+      "file_path": "raw_field_reports_list_2023_20250820_204839.json",
+      "report_count": 391,
+      "data_type": "list_field_reports"
+    },
+    {
+      "year": "2022",
+      "file_path": "raw_field_reports_list_2022_20250820_204839.json",
+      "report_count": 495,
+      "data_type": "list_field_reports"
+    },
+    {
+      "year": "2021",
+      "file_path": "raw_field_reports_list_2021_20250820_204839.json",
+      "report_count": 421,
+      "data_type": "list_field_reports"
+    },
+    {
+      "year": "2020",
+      "file_path": "raw_field_reports_list_2020_20250820_204839.json",
+      "report_count": 125,
+      "data_type": "list_field_reports"
+    }
+  ]
+}
